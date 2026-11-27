@@ -116,17 +116,6 @@ software and internal tooling on .NET.
 
 ---
 
-## `~/ writing` — The Nerd Heap
-
-<!-- BLOG-POST-LIST:START -->
-- [The &#39;SELECT&#39; Few: Enhancing SSMS with SQL Add-Ons and tweaks](https://dev.to/dotnet_emmanuel/the-select-few-enhancing-ssms-with-sql-add-ons-and-tweaks-n4k)
-- [13 years, and welcome to The Nerd Heap!](https://dev.to/dotnet_emmanuel/13-years-and-welcome-to-the-nerd-heap-1b1l)
-<!-- BLOG-POST-LIST:END -->
-
-<sub>Pulled from the dev.to feed by a GitHub Action, run on demand.</sub>
-
----
-
 <div align="center">
 
 <sub>Theme: <a href="https://github.com/OldJobobo/omarchy-retro-82-theme">Retro 82</a> for <a href="https://omarchy.org">Omarchy</a></sub>
